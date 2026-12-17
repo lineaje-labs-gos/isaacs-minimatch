@@ -21,7 +21,7 @@
     "node": "*"
   },
   "dependencies": {
-    "brace-expansion": ">=1.1.18"
+    "brace-expansion": ">=5.1.4"
   },
   "devDependencies": {
     "tap": "^15.1.6"
@@ -37,9 +37,9 @@
     "minimatch.js"
   ],
   "overrides": {
-    "brace-expansion": ">=1.1.18"
+    "brace-expansion": ">=5.1.4"
   },
   "resolutions": {
-    "brace-expansion": ">=1.1.18"
+    "brace-expansion": ">=5.1.4"
   }
 }
